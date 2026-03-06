@@ -1,0 +1,56 @@
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bhisma
+Tipe: Standard Room | Kapasitas: 2 Orang
+Malam: 2
+Total Biaya: Rp600000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bro
+Tipe: VIP Suite | Kapasitas: 4 Orang | Ekstra Layanan: Akses Kolam Renang Privat & Sarapan
+Malam: 3
+Total Biaya: Rp2760000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bro king
+Tipe: Standard Room | Kapasitas: 2 Orang
+Malam: 5
+Total Biaya: Rp1500000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: er
+Tipe: VIP Suite | Kapasitas: 4 Orang | Ekstra Layanan: Akses Kolam Renang Privat & Sarapan
+Malam: 2
+Total Biaya: Rp1840000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bhisma
+Tipe: Standard Room | Kapasitas: 2 Orang
+Malam: 2
+Total Biaya: Rp600000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bhisma vip
+Tipe: VIP Suite | Kapasitas: 4 Orang | Ekstra Layanan: Akses Kolam Renang Privat & Sarapan
+Malam: 3
+Total Biaya: Rp2760000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: sd
+Tipe: Standard Room | Kapasitas: 2 Orang
+Malam: 3
+Total Biaya: Rp900000
+------------------------------------------
+
+--- STRUK RESERVASI JINENG GUEST HOUSE ---
+Tamu: bh
+Tipe: VIP Suite | Kapasitas: 4 Orang | Ekstra Layanan: Akses Kolam Renang Privat & Sarapan
+Malam: 2
+Total Biaya: Rp1840000
+------------------------------------------

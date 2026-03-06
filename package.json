@@ -1,0 +1,10 @@
+{
+  "name": "jineng-guesthouse-app",
+  "version": "1.0.0",
+  "description": "Sistem Reservasi Jineng Guest House",
+  "main": "index.js",
+  "dependencies": {
+    "readline-sync": "^1.4.10",
+    "sqlite3": "^5.1.6"
+  }
+}
